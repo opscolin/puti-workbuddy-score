@@ -2,6 +2,13 @@
 
 一个把 WorkBuddy 积分「全自动收割」的技能：**每日自动签到**、**派猫猫旅行闭环**，以及——本技能新增的能力——**连续登录 7/14/28 天档位自动兑换奖励**。
 
+> ⚠️ **仅供个人使用（Personal use only）**
+>
+> 本项目是作者**自用**的个人自动化脚本，**不通过 WorkBuddy 官方技能市场分发**。
+> 因包含「本机登录态解密」与「自动签到 / 自动兑换」等自动化写行为，已被官方安全引擎判定为高风险，故仅作为个人工具在 GitHub 开源分享，供有需要的人在**自己的设备、用自己的账号**参考使用。
+>
+> 请**只在你自己登录的电脑上运行**，切勿用于他人账号或任何自动化滥用场景，风险自负。
+
 [English](README.md)
 
 ---
@@ -18,9 +25,18 @@ WorkBuddy「Buddy 加油站」每天签到约 100 积分、每趟旅行 5–10 �
 
 ## 安装
 
-1. 确保已登录 WorkBuddy 桌面客户端（本机存在登录态文件 `workbuddy-desktop.info`）。
-2. 把本技能安装到 `~/.workbuddy/skills/puti-workbuddy-score/`。
-3. Python 3.8+，仅标准库，无第三方依赖。
+**前置条件**：已登录 WorkBuddy 桌面客户端（本机存在登录态文件 `workbuddy-desktop.info`）；Python 3.8+（仅标准库，无第三方依赖）。
+
+**方式一：git clone（推荐）**
+
+```bash
+mkdir -p ~/.workbuddy/skills
+git clone https://github.com/opscolin/puti-workbuddy-score.git ~/.workbuddy/skills/puti-workbuddy-score
+```
+
+**方式二：下载 zip 解压**
+
+到 GitHub 仓库「Code → Download ZIP」下载，解压后把 `puti-workbuddy-score/` 文件夹放到 `~/.workbuddy/skills/` 下（确保 `SKILL.md` 直接位于该目录）。
 
 > 登录态解密引擎（`scripts/buddy_station.py`）已**内置**（源自上游技能），因此本技能自包含，**无需**再安装 `totorosir-workbuddy-score`。
 

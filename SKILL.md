@@ -9,7 +9,7 @@ category: automation
 version: 1.0.0
 author: 菩提墨
 agent_created: true
-visibility: public
+visibility: private
 license: MIT-0
 metadata:
   openclaw:

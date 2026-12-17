@@ -2,6 +2,12 @@
 
 A WorkBuddy skill that fully automates your daily credit harvesting: **auto check-in**, **Buddy travel loop**, and — the new capability — **automatic redemption of the 7/14/28-day streak rewards**.
 
+> ⚠️ **Personal use only**
+>
+> This is the author's **personal** automation script, **not distributed through the official WorkBuddy skill marketplace**. It was rejected by the official security engine because it reads/decrypts the local login credential and performs automated write operations (auto check-in / redemption).
+>
+> Run it **only on your own device with your own account**, at your own risk. Do not use it on other people's accounts.
+
 [中文说明](README.zh.md)
 
 ---
@@ -18,9 +24,18 @@ WorkBuddy's "Buddy 加油站" (Buddy Gas Station) gives ~100 credits/day for che
 
 ## Installation
 
-1. Ensure you are logged in to the WorkBuddy desktop client (a local login-state file `workbuddy-desktop.info` must exist).
-2. Install this skill into `~/.workbuddy/skills/puti-workbuddy-score/`.
-3. Python 3.8+ with the standard library only — no third-party dependencies.
+**Prerequisites**: Logged in to the WorkBuddy desktop client (a local login-state file `workbuddy-desktop.info` must exist); Python 3.8+ (standard library only, no third-party dependencies).
+
+**Option A — git clone (recommended)**
+
+```bash
+mkdir -p ~/.workbuddy/skills
+git clone https://github.com/opscolin/puti-workbuddy-score.git ~/.workbuddy/skills/puti-workbuddy-score
+```
+
+**Option B — download ZIP**
+
+On GitHub, go to "Code → Download ZIP", extract it, and place the `puti-workbuddy-score/` folder under `~/.workbuddy/skills/` (make sure `SKILL.md` sits directly in that folder).
 
 > The login-state decryption engine (`scripts/buddy_station.py`) is **vendored** from the upstream skill, so this skill is self-contained and does not require `totorosir-workbuddy-score` to be installed.
 
