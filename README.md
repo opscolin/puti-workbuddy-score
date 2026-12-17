@@ -85,6 +85,7 @@ The script only redeems a tier when its status is `available`; after redemption 
 
 This project is a **derivative work** of `totorosir-workbuddy-score` (WorkBuddy 积分助手, available in the WorkBuddy skill marketplace):
 
+- **This project's author**: 菩提墨 (Putimo) — 公众号「菩提树下学AI」
 - **Upstream author**: TOTORO (totorosir) — 公众号「龙猫科技说」
 - **Upstream license**: MIT-0
 - **Vendored engine**: `scripts/vendor/buddy_station.py` is the upstream login-state decryption engine, included **unmodified** under MIT-0. See `scripts/vendor/NOTICE.md`.

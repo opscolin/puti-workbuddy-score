@@ -6,7 +6,7 @@ description: "WorkBuddy 积分全自动助手：每日自动签到领积分（�
 description_zh: "WorkBuddy 积分全自动助手：①每日自动签到（幂等）；②派猫猫旅行闭环（早上派出、4 小时后自动领取旅行积分，先领后派）；③连续登录 7/14/28 天档位自动兑换奖励（服务端返回 available 时自动 redeem，这是相对积分助手新增的能力）。基于 totorosir-workbuddy-score 二次开发（内置其 MIT-0 引擎完成登录态解密），单脚本编排三项任务，配合定时自动化即可全自动积分收割。"
 category: automation
 version: 1.0.0
-author: Mo
+author: 菩提墨
 agent_created: true
 visibility: public
 license: MIT-0
@@ -120,6 +120,7 @@ allowed-tools: Bash
 
 本技能是 **`totorosir-workbuddy-score`（WorkBuddy 积分助手）的二次开发（derivative work）**，如实声明如下：
 
+- **本项目作者**：**菩提墨**，公众号「菩提树下学AI」
 - **上游项目**：`totorosir-workbuddy-score`，作者 **TOTORO（totorosir）**，公众号「龙猫科技说」
 - **上游许可证**：MIT-0
 - **本技能新增能力**：连续登录 7 / 14 / 28 天档位**自动兑换**（上游仅只读展示、且明确不碰兑换接口），以及单脚本每日自动化编排

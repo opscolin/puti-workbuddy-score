@@ -85,6 +85,7 @@ python3 scripts/auto_daily.py --mode daily --json
 
 本项目是 **`totorosir-workbuddy-score`（WorkBuddy 积分助手）的二次开发（derivative work）**：
 
+- **本项目作者**：菩提墨 —— 公众号「菩提树下学AI」
 - **上游作者**：TOTORO（totorosir）—— 公众号「龙猫科技说」
 - **上游许可证**：MIT-0
 - **内置引擎**：`scripts/vendor/buddy_station.py` 为上游登录态解密引擎，按 MIT-0 **未改动**内置，见 `scripts/vendor/NOTICE.md`
