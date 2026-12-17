@@ -43,7 +43,7 @@ allowed-tools: Bash
 
 ## 二、前置条件
 
-1. **内置引擎（自包含）**：登录态解密与基础接口调用由 `scripts/vendor/buddy_station.py` 提供（源自 `totorosir-workbuddy-score`，MIT-0，见 `scripts/vendor/NOTICE.md`），无需额外安装上游技能；脚本 `find_engine()` 也会优先用内置引擎，并可用 `WORKBUDDY_SCORE_ENGINE` 环境变量覆盖。
+1. **内置引擎（自包含）**：登录态解密与基础接口调用由 `scripts/buddy_station.py` 提供（源自 `totorosir-workbuddy-score`，MIT-0，见 `scripts/NOTICE.md`），无需额外安装上游技能；脚本 `find_engine()` 也会优先用内置引擎，并可用 `WORKBUDDY_SCORE_ENGINE` 环境变量覆盖。
 2. **用户已登录 WorkBuddy 客户端**（本机存在登录态文件 `workbuddy-desktop.info`）。找不到时停止并提示登录。
 3. **Python 3.8+ 标准库**（无第三方依赖）。
 
@@ -124,5 +124,5 @@ allowed-tools: Bash
 - **上游项目**：`totorosir-workbuddy-score`，作者 **TOTORO（totorosir）**，公众号「龙猫科技说」
 - **上游许可证**：MIT-0
 - **本技能新增能力**：连续登录 7 / 14 / 28 天档位**自动兑换**（上游仅只读展示、且明确不碰兑换接口），以及单脚本每日自动化编排
-- **内置引擎**：`scripts/vendor/buddy_station.py` 为上游项目的登录态解密引擎（未改动），来源与致谢见 `scripts/vendor/NOTICE.md`
+- **内置引擎**：`scripts/buddy_station.py` 为上游项目的登录态解密引擎（未改动），来源与致谢见 `scripts/NOTICE.md`
 - **本技能许可证**：MIT-0

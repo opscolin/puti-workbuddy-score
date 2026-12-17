@@ -13,8 +13,8 @@
   - 写操作仅限四个已验证接口：daily-checkin（幂等）、growth/redeem（连登兑换）、
     growth/buddy/travel/claim、growth/buddy/travel/depart。
   - 连登兑换仅在服务端返回 available 时触发；旅行派遣前必查 daily_limit_reached。
-  - 登录态解密与基础接口由内置引擎 vendor/buddy_station.py 完成（源自
-    totorosir-workbuddy-score，作者 TOTORO，MIT-0，见 scripts/vendor/NOTICE.md），
+  - 登录态解密与基础接口由内置引擎 scripts/buddy_station.py 完成（源自
+    totorosir-workbuddy-score，作者 TOTORO，MIT-0，见 scripts/NOTICE.md），
     本脚本只在其上新增「连登兑换」能力并做编排，不重复实现加密解密。
 
 用法：
@@ -31,7 +31,7 @@ import glob
 from datetime import datetime
 
 # ---------------------------------------------------------------------------
-# 引擎发现：优先用内置 vendor/buddy_station.py（自包含），兜底用本机已安装的 totorosir-workbuddy-score
+# 引擎发现：优先用内置 scripts/buddy_station.py（自包含），兜底用本机已安装的 totorosir-workbuddy-score
 # ---------------------------------------------------------------------------
 
 def find_engine():
@@ -39,7 +39,7 @@ def find_engine():
     if env and os.path.isfile(env):
         return env
     # 1) 本技能内置引擎（自包含，优先）
-    vendored = os.path.join(os.path.dirname(os.path.abspath(__file__)), "vendor", "buddy_station.py")
+    vendored = os.path.join(os.path.dirname(os.path.abspath(__file__)), "buddy_station.py")
     if os.path.isfile(vendored):
         return vendored
     # 2) 兜底：本机已安装的 totorosir-workbuddy-score 引擎（可选）
@@ -56,7 +56,7 @@ def find_engine():
 
 _engine = find_engine()
 if not _engine:
-    sys.stderr.write("错误：未找到积分引擎 buddy_station.py（技能包可能不完整，缺少 scripts/vendor/）\n")
+    sys.stderr.write("错误：未找到积分引擎 buddy_station.py（技能包可能不完整）\n")
     sys.exit(1)
 sys.path.insert(0, os.path.dirname(_engine))
 import buddy_station as bs  # noqa: E402

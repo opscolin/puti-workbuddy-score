@@ -22,7 +22,7 @@ WorkBuddy「Buddy 加油站」每天签到约 100 积分、每趟旅行 5–10 �
 2. 把本技能安装到 `~/.workbuddy/skills/puti-workbuddy-score/`。
 3. Python 3.8+，仅标准库，无第三方依赖。
 
-> 登录态解密引擎（`scripts/vendor/buddy_station.py`）已**内置**（源自上游技能），因此本技能自包含，**无需**再安装 `totorosir-workbuddy-score`。
+> 登录态解密引擎（`scripts/buddy_station.py`）已**内置**（源自上游技能），因此本技能自包含，**无需**再安装 `totorosir-workbuddy-score`。
 
 ## 用法
 
@@ -90,7 +90,7 @@ python3 scripts/auto_daily.py --mode daily --json
 - **本项目作者**：菩提墨 —— 公众号「菩提树下学AI」
 - **上游作者**：TOTORO（totorosir）—— 公众号「龙猫科技说」
 - **上游许可证**：MIT-0
-- **内置引擎**：`scripts/vendor/buddy_station.py` 为上游登录态解密引擎，按 MIT-0 **未改动**内置，见 `scripts/vendor/NOTICE.md`
+- **内置引擎**：`scripts/buddy_station.py` 为上游登录态解密引擎，按 MIT-0 **未改动**内置，见 `scripts/NOTICE.md`
 - **本技能新增**：7/14/28 天连登自动兑换 + 单脚本每日编排
 
 **本项目许可证**：MIT-0。

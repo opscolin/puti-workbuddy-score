@@ -22,7 +22,7 @@ WorkBuddy's "Buddy 加油站" (Buddy Gas Station) gives ~100 credits/day for che
 2. Install this skill into `~/.workbuddy/skills/puti-workbuddy-score/`.
 3. Python 3.8+ with the standard library only — no third-party dependencies.
 
-> The login-state decryption engine (`scripts/vendor/buddy_station.py`) is **vendored** from the upstream skill, so this skill is self-contained and does not require `totorosir-workbuddy-score` to be installed.
+> The login-state decryption engine (`scripts/buddy_station.py`) is **vendored** from the upstream skill, so this skill is self-contained and does not require `totorosir-workbuddy-score` to be installed.
 
 ## Usage
 
@@ -90,7 +90,7 @@ This project is a **derivative work** of `totorosir-workbuddy-score` (WorkBuddy 
 - **This project's author**: 菩提墨 (Putimo) — 公众号「菩提树下学AI」
 - **Upstream author**: TOTORO (totorosir) — 公众号「龙猫科技说」
 - **Upstream license**: MIT-0
-- **Vendored engine**: `scripts/vendor/buddy_station.py` is the upstream login-state decryption engine, included **unmodified** under MIT-0. See `scripts/vendor/NOTICE.md`.
+- **Vendored engine**: `scripts/buddy_station.py` is the upstream login-state decryption engine, included **unmodified** under MIT-0. See `scripts/NOTICE.md`.
 - **New in this skill**: automatic 7/14/28-day streak redemption + single-script daily orchestration.
 
 **This project**: MIT-0.
