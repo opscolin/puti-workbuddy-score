@@ -50,10 +50,10 @@ Sample output:
 
 Use WorkBuddy's built-in recurring automation (no cron / launchd needed):
 
-| Time      | Command        | Purpose                                    |
-|-----------|----------------|--------------------------------------------|
-| 08:00     | `--mode daily` | check-in + streak redemption + dispatch    |
-| 12:05     | `--mode collect`| claim travel reward + streak redemption    |
+| Time  | Command          | Purpose                                 |
+| ----- | ---------------- | --------------------------------------- |
+| 08:00 | `--mode daily`   | check-in + streak redemption + dispatch |
+| 12:05 | `--mode collect` | claim travel reward + streak redemption |
 
 The `collect` run is optional — arrived travel rewards persist and are back-filled by the next `daily` run, so dropping it only delays same-day collection, it never loses credits.
 
@@ -65,7 +65,9 @@ Streak rewards are counted by **current-month consecutive-login days** (`streak.
   - `streak.days`, `streak.next_tier`, `streak.next_tier_remaining`
   - `redemption_status.tier_7d_status / tier_14d_status / tier_28d_status` (`available` / `claimed` / `locked`)
   - `redemption_status.tiers[]` (`tier`, `days`, `credit`, `energy`, `cards`, `chances`)
-- **Redeem** — `POST https://www.workbuddy.cn/activity/growth/redeem`
+- **Redeem** — `POST https://www.workbuddy.cn/activity/growth/redeem`  
+  |  |  |  |  
+  | --- | --- | --- |
   - body: `{"tier": "7d"|"14d"|"28d", "client_token": "<random uuid>"}`
   - **`client_token` is required** — omitting it returns `400 invalid redemption request` (a common pitfall).
   - returns `credit_granted`, `energy_granted`, `cards_granted`, `cards_overflow`, `chances_granted`.
@@ -86,12 +88,18 @@ The script only redeems a tier when its status is `available`; after redemption 
 This project is a **derivative work** of `totorosir-workbuddy-score` (WorkBuddy 积分助手, available in the WorkBuddy skill marketplace):
 
 - **This project's author**: 菩提墨 (Putimo) — 公众号「菩提树下学AI」
-- **Upstream author**: TOTORO (totorosir) — 公众号「龙猫科技说」
+- **Upstream author**: TOTORO (totorosir) 
 - **Upstream license**: MIT-0
 - **Vendored engine**: `scripts/vendor/buddy_station.py` is the upstream login-state decryption engine, included **unmodified** under MIT-0. See `scripts/vendor/NOTICE.md`.
 - **New in this skill**: automatic 7/14/28-day streak redemption + single-script daily orchestration.
 
 **This project**: MIT-0.
+
+### Follow the official account
+
+Scan the QR code to follow the WeChat official account 「菩提树下学AI」:
+
+<img src="assets/wechat-qrcode.jpg" alt="WeChat official account 菩提树下学AI QR code" width="180">
 
 ## Disclaimer
 

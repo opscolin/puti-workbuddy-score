@@ -50,10 +50,10 @@ python3 scripts/auto_daily.py --mode daily --json
 
 用 WorkBuddy 自带定时自动化调度（无需 crontab / launchd）：
 
-| 时间 | 命令 | 作用 |
-|---|---|---|
-| 08:00 | `--mode daily` | 签到 + 连登兑换 + 派猫猫 |
-| 12:05 | `--mode collect` | 领旅行积分 + 连登兑换 |
+| 时间    | 命令               | 作用              |
+| ----- | ---------------- | --------------- |
+| 08:00 | `--mode daily`   | 签到 + 连登兑换 + 派猫猫 |
+| 12:05 | `--mode collect` | 领旅行积分 + 连登兑换    |
 
 `collect` 可省略——已到达的旅行积分会保留，下次 `daily` 运行自动补领，只是到账延后、绝不丢分。
 
@@ -65,7 +65,9 @@ python3 scripts/auto_daily.py --mode daily --json
   - `streak.days`、`streak.next_tier`、`streak.next_tier_remaining`
   - `redemption_status.tier_7d_status / tier_14d_status / tier_28d_status`（`available` / `claimed` / `locked`）
   - `redemption_status.tiers[]`（`tier`、`days`、`credit`、`energy`、`cards`、`chances`）
-- **兑换**：`POST https://www.workbuddy.cn/activity/growth/redeem`
+- **兑换**：`POST https://www.workbuddy.cn/activity/growth/redeem`  
+  |  |  |  |  
+  | --- | --- | --- |
   - body：`{"tier": "7d"|"14d"|"28d", "client_token": "<随机uuid>"}`
   - **`client_token` 必传**，漏传会返回 `400 invalid redemption request`（常见坑）。
   - 返回 `credit_granted`、`energy_granted`、`cards_granted`、`cards_overflow`、`chances_granted`。
@@ -86,12 +88,18 @@ python3 scripts/auto_daily.py --mode daily --json
 本项目是 **`totorosir-workbuddy-score`（WorkBuddy 积分助手）的二次开发（derivative work）**：
 
 - **本项目作者**：菩提墨 —— 公众号「菩提树下学AI」
-- **上游作者**：TOTORO（totorosir）—— 公众号「龙猫科技说」
+- **上游作者**：TOTORO（totorosir）
 - **上游许可证**：MIT-0
 - **内置引擎**：`scripts/vendor/buddy_station.py` 为上游登录态解密引擎，按 MIT-0 **未改动**内置，见 `scripts/vendor/NOTICE.md`
 - **本技能新增**：7/14/28 天连登自动兑换 + 单脚本每日编排
 
 **本项目许可证**：MIT-0。
+
+### 关注公众号
+
+扫描二维码，关注公众号「菩提树下学AI」：
+
+<img src="assets/wechat-qrcode.jpg" alt="公众号「菩提树下学AI」二维码" width="180">
 
 ## 免责声明
 
