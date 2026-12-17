@@ -4,6 +4,7 @@ display_name: 菩提WorkBuddy积分助手
 display_name_en: Puti WorkBuddy Score
 description: "WorkBuddy 积分全自动助手：每日自动签到领积分（幂等）、派猫猫旅行闭环（早上派出、4 小时后自动领取旅行积分）、连续登录 7/14/28 天档位自动兑换奖励（新增能力，服务端标记 available 时自动 redeem）。基于 totorosir-workbuddy-score 二次开发（内置其 MIT-0 引擎做登录态解密），单脚本 auto_daily.py 完成编排。触发词：自动签到、每日签到、签到领积分、连登兑换、连续登录奖励、7天奖励、14天奖励、28天奖励、派猫猫旅行、旅行积分、领取旅行奖励、积分全自动、每日积分任务。"
 description_zh: "WorkBuddy 积分全自动助手：①每日自动签到（幂等）；②派猫猫旅行闭环（早上派出、4 小时后自动领取旅行积分，先领后派）；③连续登录 7/14/28 天档位自动兑换奖励（服务端返回 available 时自动 redeem，这是相对积分助手新增的能力）。基于 totorosir-workbuddy-score 二次开发（内置其 MIT-0 引擎完成登录态解密），单脚本编排三项任务，配合定时自动化即可全自动积分收割。"
+description_en: "WorkBuddy credit auto-harvest skill: (1) idempotent daily auto check-in; (2) Buddy travel loop — dispatch in the morning, auto-claim travel credits about 4 hours later, claim-then-depart; (3) auto-redemption of 7/14/28-day consecutive-login streak rewards — redeems when the server marks a tier available (a capability the upstream skill lacks). Built on totorosir-workbuddy-score (vendored MIT-0 engine for login-state decryption), orchestrated by a single script auto_daily.py for fully automated credit harvesting."
 category: automation
 version: 1.0.0
 author: 菩提墨
